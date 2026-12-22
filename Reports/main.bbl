@@ -1,0 +1,68 @@
+% $ biblatex auxiliary file $
+% $ biblatex bbl format version 3.3 $
+% Do not modify the above lines!
+%
+% This is an auxiliary file used by the 'biblatex' package.
+% This file may safely be deleted. It will be recreated by
+% biber as required.
+%
+\begingroup
+\makeatletter
+\@ifundefined{ver@biblatex.sty}
+  {\@latex@error
+     {Missing 'biblatex' package}
+     {The bibliography requires the 'biblatex' package.}
+      \aftergroup\endinput}
+  {}
+\endgroup
+
+
+\refsection{0}
+  \datalist[entry]{nty/global//global/global/global}
+    \entry{zhang1999}{article}{}{}
+      \name{author}{4}{}{%
+        {{hash=24007f156eb06261431b2b25b64844f8}{%
+           family={Zhang},
+           familyi={Z\bibinitperiod},
+           given={S.},
+           giveni={S\bibinitperiod}}}%
+        {{hash=9c4f74447bd064e137b853534877a881}{%
+           family={Zhu},
+           familyi={Z\bibinitperiod},
+           given={C.},
+           giveni={C\bibinitperiod}}}%
+        {{hash=cd217cbbab82724fdd07d4ad375fcd82}{%
+           family={Sin},
+           familyi={S\bibinitperiod},
+           given={J.\bibnamedelimi K.\bibnamedelimi O.},
+           giveni={J\bibinitperiod\bibinitdelim K\bibinitperiod\bibinitdelim O\bibinitperiod}}}%
+        {{hash=709908c8cddfdc18730fd3848f739704}{%
+           family={Mok},
+           familyi={M\bibinitperiod},
+           given={P.\bibnamedelimi K.\bibnamedelimi T.},
+           giveni={P\bibinitperiod\bibinitdelim K\bibinitperiod\bibinitdelim T\bibinitperiod}}}%
+      }
+      \strng{namehash}{de2884720cdf1d0585d9aab9a29bb612}
+      \strng{fullhash}{f2fb094ad46ed41f053f56809f356402}
+      \strng{fullhashraw}{f2fb094ad46ed41f053f56809f356402}
+      \strng{bibnamehash}{de2884720cdf1d0585d9aab9a29bb612}
+      \strng{authorbibnamehash}{de2884720cdf1d0585d9aab9a29bb612}
+      \strng{authornamehash}{de2884720cdf1d0585d9aab9a29bb612}
+      \strng{authorfullhash}{f2fb094ad46ed41f053f56809f356402}
+      \strng{authorfullhashraw}{f2fb094ad46ed41f053f56809f356402}
+      \field{sortinit}{Z}
+      \field{sortinithash}{96892c0b0a36bb8557c40c49813d48b3}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{IEEE Electron Device Letters}
+      \field{number}{11}
+      \field{title}{A Novel Ultrathin Elevated Channel Low-Temperature Poly-{Si} {TFT}}
+      \field{volume}{20}
+      \field{year}{1999}
+      \field{pages}{569\bibrangedash 571}
+      \range{pages}{3}
+    \endentry
+  \enddatalist
+\endrefsection
+\endinput
+

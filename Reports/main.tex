@@ -1,0 +1,71 @@
+% Copy this folder into Reports/ and name it after the report. Keep main.tex.
+% Building exports Reports/<folder name>.pdf beside the source folder.
+% Open this folder in VS Code. Save to build, then Ctrl+Alt+V to preview.
+% Optional style: copy ONE layout.tex into Format/ and rebuild (Ctrl+Alt+B).
+% Leave Format/ empty for a standard article.
+
+% 1. Your details -----------------------------------------------------------
+\newcommand{\PaperTitle}{Your Paper Title}
+\newcommand{\RunningTitle}{Short Title}
+\newcommand{\AuthorName}{Your Name}
+\newcommand{\Institution}{Department, University}
+\newcommand{\ContactEmail}{name@example.com}
+\newcommand{\SummaryText}{State your question, explain your approach, and
+summarize the main finding and its significance.}
+\newcommand{\KeyTerms}{first term, second term, third term}
+
+% 2. Setup. The optional layout handles the title and reference style.
+\InputIfFileExists{Format/layout.tex}{}{%
+  \documentclass{article}
+  \usepackage[backend=biber,style=numeric]{biblatex}
+  \title{\PaperTitle}
+  \author{\AuthorName\\\Institution}
+  \date{}
+  \newcommand{\StartPaper}{%
+    \maketitle
+    \begin{abstract}\SummaryText\end{abstract}
+    \noindent\textbf{Keywords:} \KeyTerms\par}
+}
+\usepackage{amsmath,amssymb}
+\usepackage{graphicx}
+\graphicspath{{figures/}}
+\addbibresource{references.bib}
+
+% 3. Write here. Rename or remove sections as needed.
+\begin{document}
+\StartPaper
+
+\section{Introduction}
+Introduce the topic and explain the question your paper addresses.
+Here is an example of a citation~\parencite{zhang1999}.
+
+\section{Approach}
+\label{sec:approach}
+Describe your sources, assumptions, and methods.
+
+\subsection{Example calculation}
+For a set of $n$ observations, the sample mean is
+\begin{equation}
+  \bar{x} = \frac{1}{n}\sum_{i=1}^{n} x_i.
+  \label{eq:mean}
+\end{equation}
+
+\section{Results and Discussion}
+Interpret your evidence and explain its limitations. Use \eqref{eq:mean}
+to refer to the equation above.
+
+% To add a figure, place results.pdf in figures/ and uncomment this block.
+% \begin{figure}[htbp]
+%   \centering
+%   \includegraphics[width=0.9\linewidth]{results.pdf}
+%   \caption{Describe the result.}
+%   \label{fig:results}
+% \end{figure}
+% See Figure~\ref{fig:results}.
+
+\section{Conclusion}
+Summarize your answer and its implications.
+
+% 4. Only cited entries from references.bib appear here.
+\printbibliography
+\end{document}
