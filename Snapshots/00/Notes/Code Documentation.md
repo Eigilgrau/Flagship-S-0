@@ -31,6 +31,7 @@
 ## Per Module Details
 template here
 - **Module Type:** Function Block
+- **Programming Paradigm:**
 - **Description:** 
 - **Function/s:**
 
@@ -39,12 +40,14 @@ template here
 
 `DIST_STN`
 - **Module Type:** Program
+- **Programming Paradigm:** SFC
 - **Description:** The main program
 - **Function/s:**
 	- Entails the main program sequence
 
 `PLC_PRG`
 - **Module Type:** Program
+- **Programming Paradigm:** ST
 - **Description:** Hardware-Code integration
 - **Function/s:**
 	- Input-Output mappings of the PLC and project code
@@ -54,7 +57,8 @@ template here
 
 `state_LookUp`
 - **Module Type:** Function
-	- **Description:** Lookup table like but in a `case` programming form for state representation  
+- **Programming Paradigm:** ST
+- **Description:** Lookup table like but in a `case` programming form for state representation  
 - **Function/s:**
 	- A function that returns information about abnormality and accompanied message for a specific state code
 	- Remove code redundancy when assigning a specific state in any part of the project
@@ -65,6 +69,7 @@ template here
 
 `o_iv_state`
 - **Module Type:** Function Block
+- **Programming Paradigm:** SFC
 - **Description:** Expressing ejector states
 - **Function/s:**
 	- Verify the current ejector state and translate for code interpretability in logic processing
@@ -78,3 +83,34 @@ template here
 - for checking and correctly responding to faults in local and global effect
 ### Operation
 - for the intended operation of the station under normal conditions
+
+
+## Faults
+### Distribution
+#### Non-severe
+- Magazine workpieces waiting with no priority workpieces; jammed Ejector
+- Priority workpiece waiting; jammed separator
+- Blocked sensor vi for 2 seconds
+#### Severe
+- Inferred undispensed, outcoming workpiece
+### Measuring
+#### Non-severe
+- actuator iv is extended after measuring queue
+- sensor ii obstruction during measuring queue
+- robot arm iii jammed
+- actuator vi jammed
+#### Severe
+- Inferred unmeasured, outcoming workpiece
+- sensor iii obstruction
+- sensor ii identified, sensor iii absent
+- actuator iv retracted during measuring queue
+- actuator vi is incorrectly positioned with the measuring logic
+### Sorting
+#### Non-severe
+- blocked sensor v while an outgoing, sorted workpiece
+- actuators v and vi are incorrectly positioned with the sorting logic
+- actuator vi is retracted during sorting queue
+#### Severe
+- actuator vi is retracted in invalid 
+- invalid workpiece color and material
+- inferred unmeasured, outcoming workpiece
